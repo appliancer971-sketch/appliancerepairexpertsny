@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appliance Repair Experts | Appliance Repair Service in Staten Island, NY</title>
+<meta name="description" content="Appliance Repair Experts offers fast, reliable appliance repair service near you in Staten Island, NY. Washer repair, dryer repair, refrigerator repair & more. Call 917-653-3433.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1C2B39;
+    --slate:#2F5D77;
+    --slate-light:#3E7996;
+    --orange:#E8871E;
+    --orange-dark:#C96E10;
+    --bg:#F5F7F8;
+    --card:#FFFFFF;
+    --text:#1F2937;
+    --muted:#5B6B78;
+    --line:#E1E6E9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    line-height:1.6;
+  }
+  h1,h2,h3,h4{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    color:var(--navy);
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .container{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ===== Ticket stub signature shape (used on cards) ===== */
+  .ticket{
+    position:relative;
+    background:var(--card);
+    border-radius:10px;
+    border:1px solid var(--line);
+    box-shadow:0 2px 6px rgba(28,43,57,0.05);
+  }
+  .ticket::before{
+    content:"";
+    position:absolute;
+    top:-9px;
+    left:28px;
+    width:18px;
+    height:18px;
+    background:var(--bg);
+    border:1px solid var(--line);
+    border-radius:50%;
+  }
+
+  /* ===== Header ===== */
+  header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:var(--navy);
+    border-bottom:3px solid var(--orange);
+  }
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 24px;
+    max-width:1140px;
+    margin:0 auto;
+    gap:20px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .brand img{
+    height:48px;
+    width:auto;
+    border-radius:4px;
+  }
+  .brand-name{
+    font-family:'Oswald',sans-serif;
+    font-size:19px;
+    color:#fff;
+    font-weight:600;
+    letter-spacing:0.03em;
+    line-height:1.2;
+  }
+  .brand-name span{
+    display:block;
+    font-family:'Inter',sans-serif;
+    text-transform:none;
+    font-size:11px;
+    font-weight:400;
+    color:#B9C6CF;
+    letter-spacing:0.04em;
+  }
+  nav{
+    display:flex;
+    align-items:center;
+    gap:28px;
+  }
+  nav a{
+    color:#E8ECEE;
+    font-size:14px;
+    font-weight:500;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+  }
+  nav a:hover{color:var(--orange);}
+  .call-btn{
+    background:var(--orange);
+    color:#fff !important;
+    padding:10px 18px;
+    border-radius:6px;
+    font-weight:600;
+    white-space:nowrap;
+  }
+  .call-btn:hover{background:var(--orange-dark);color:#fff !important;}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--slate) 100%);
+    color:#fff;
+    padding:64px 0 0 0;
+    overflow:hidden;
+  }
+  .hero-inner{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:40px;
+    align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(232,135,30,0.15);
+    border:1px solid rgba(232,135,30,0.5);
+    color:var(--orange);
+    font-size:12px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+    padding:6px 12px;
+    border-radius:20px;
+    margin-bottom:18px;
+  }
+  .hero h1{
+    color:#fff;
+    font-size:44px;
+    line-height:1.15;
+    margin-bottom:18px;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--orange);
+  }
+  .hero p{
+    color:#CBD8DF;
+    font-size:17px;
+    max-width:520px;
+    margin-bottom:28px;
+  }
+  .hero-ctas{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-bottom:36px;
+  }
+  .btn-primary{
+    background:var(--orange);
+    color:#fff;
+    padding:14px 26px;
+    border-radius:6px;
+    font-weight:600;
+    font-size:15px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .btn-primary:hover{background:var(--orange-dark);}
+  .btn-secondary{
+    border:1px solid rgba(255,255,255,0.35);
+    color:#fff;
+    padding:14px 26px;
+    border-radius:6px;
+    font-weight:600;
+    font-size:15px;
+  }
+  .btn-secondary:hover{border-color:var(--orange);color:var(--orange);}
+  .hero-stats{
+    display:flex;
+    gap:32px;
+    padding-top:14px;
+    border-top:1px solid rgba(255,255,255,0.15);
+  }
+  .hero-stats div strong{
+    display:block;
+    font-family:'Oswald',sans-serif;
+    font-size:24px;
+    color:#fff;
+  }
+  .hero-stats div span{
+    font-size:12px;
+    color:#9FB2BD;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+  }
+  .hero-image{
+    position:relative;
+  }
+  .hero-image img{
+    border-radius:12px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.35);
+    border:1px solid rgba(255,255,255,0.1);
+  }
+  .hero-image .badge{
+    position:absolute;
+    bottom:-18px;
+    left:-18px;
+    background:var(--orange);
+    color:#fff;
+    padding:14px 18px;
+    border-radius:8px;
+    font-family:'Oswald',sans-serif;
+    font-size:14px;
+    font-weight:600;
+    text-transform:uppercase;
+    box-shadow:0 10px 24px rgba(201,110,16,0.4);
+  }
+  .badge span{
+    display:block;
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    font-weight:400;
+    text-transform:none;
+    opacity:0.9;
+  }
+
+  /* ===== Section shared ===== */
+  section{padding:80px 0;}
+  .section-head{
+    text-align:center;
+    max-width:640px;
+    margin:0 auto 48px auto;
+  }
+  .section-head .kicker{
+    color:var(--orange);
+    font-size:13px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    margin-bottom:8px;
+    display:block;
+  }
+  .section-head h2{
+    font-size:32px;
+    margin-bottom:12px;
+  }
+  .section-head p{
+    color:var(--muted);
+    font-size:15px;
+  }
+
+  /* ===== Services ===== */
+  .services{background:var(--card);}
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .service-card{
+    padding:30px 26px 26px 26px;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .service-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 28px rgba(28,43,57,0.1);
+  }
+  .service-num{
+    font-family:'Oswald',sans-serif;
+    font-size:12px;
+    font-weight:600;
+    color:var(--slate-light);
+    letter-spacing:0.08em;
+    margin-bottom:10px;
+    display:block;
+  }
+  .service-card h3{
+    font-size:18px;
+    margin-bottom:10px;
+    color:var(--navy);
+  }
+  .service-card p{
+    font-size:14px;
+    color:var(--muted);
+  }
+
+  /* ===== Why choose ===== */
+  .why{
+    background:var(--bg);
+  }
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+  }
+  .why-card{
+    padding:26px 20px;
+    text-align:left;
+  }
+  .why-icon{
+    width:42px;
+    height:42px;
+    border-radius:8px;
+    background:var(--navy);
+    color:var(--orange);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Oswald',sans-serif;
+    font-weight:700;
+    font-size:16px;
+    margin-bottom:16px;
+  }
+  .why-card h3{
+    font-size:15.5px;
+    margin-bottom:8px;
+    line-height:1.3;
+  }
+  .why-card p{
+    font-size:13.5px;
+    color:var(--muted);
+  }
+
+  /* ===== FAQ ===== */
+  .faq{background:var(--card);}
+  .faq-list{
+    max-width:760px;
+    margin:0 auto;
+  }
+  details{
+    border-bottom:1px solid var(--line);
+    padding:20px 4px;
+  }
+  details:first-child{border-top:1px solid var(--line);}
+  summary{
+    cursor:pointer;
+    font-family:'Oswald',sans-serif;
+    font-size:16px;
+    color:var(--navy);
+    list-style:none;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";
+    font-size:22px;
+    color:var(--orange);
+    font-family:'Inter',sans-serif;
+    flex-shrink:0;
+    transition:transform 0.2s ease;
+  }
+  details[open] summary::after{
+    content:"−";
+  }
+  details p{
+    margin-top:12px;
+    color:var(--muted);
+    font-size:14.5px;
+    max-width:680px;
+  }
+
+  /* ===== Contact ===== */
+  .contact{
+    background:var(--navy);
+    color:#fff;
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:40px;
+    align-items:stretch;
+  }
+  .contact-info h2{
+    color:#fff;
+    font-size:30px;
+    margin-bottom:14px;
+  }
+  .contact-info p{
+    color:#B9C6CF;
+    font-size:15px;
+    margin-bottom:28px;
+  }
+  .contact-row{
+    display:flex;
+    gap:14px;
+    padding:16px 0;
+    border-top:1px solid rgba(255,255,255,0.12);
+  }
+  .contact-row:last-of-type{border-bottom:1px solid rgba(255,255,255,0.12);}
+  .contact-row .ci-icon{
+    width:36px;
+    height:36px;
+    border-radius:8px;
+    background:rgba(232,135,30,0.15);
+    color:var(--orange);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:16px;
+    flex-shrink:0;
+  }
+  .contact-row div strong{
+    display:block;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:#8FA2AE;
+    margin-bottom:4px;
+  }
+  .contact-row div a, .contact-row div span{
+    font-size:15px;
+    color:#fff;
+    font-weight:500;
+  }
+  .map-wrap{
+    border-radius:10px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.15);
+    min-height:340px;
+  }
+  .map-wrap iframe{
+    width:100%;
+    height:100%;
+    min-height:340px;
+    border:0;
+  }
+
+  /* ===== Footer ===== */
+  footer{
+    background:#132029;
+    color:#8FA2AE;
+    padding:32px 0;
+    text-align:center;
+    font-size:13px;
+  }
+  footer a{color:var(--orange);}
+
+  /* ===== Responsive ===== */
+  @media(max-width:960px){
+    nav{display:none;}
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-image{order:-1;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr) ;}
+    .contact-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:32px;}
+  }
+  @media(max-width:560px){
+    .services-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:20px;flex-wrap:wrap;}
+    .header-inner{padding:12px 16px;}
+    .brand-name{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <img src="https://appliancerepairexpertsny.com/images/header.jpg" alt="Appliance Repair Experts logo">
+      <div class="brand-name">Appliance Repair Experts<span>Staten Island, NY</span></div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:9176533433">Call 917-653-3433</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">● Local &amp; Available Today</span>
+      <h1>Staten Island's Trusted <em>Appliance Repair Service</em></h1>
+      <p>When your washer, dryer, refrigerator, or oven breaks down, you need an <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">appliance repair service near me</a> that shows up fast and fixes it right the first time. That's exactly what Appliance Repair Experts delivers.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="tel:9176533433">📞 Call for Same-Day Service</a>
+        <a class="btn-secondary" href="#services">View Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>15+</strong><span>Years Repairing Appliances</span></div>
+        <div><strong>100%</strong><span>Satisfaction Focused</span></div>
+        <div><strong>7 Days</strong><span>A Week Availability</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://appliancerepairexpertsny.com/images/header2.jpg" alt="Appliance repair technician servicing a washer in Staten Island">
+      <div class="badge">Repair My Appliance<span>Fast, Honest, Local Service</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Our Services</span>
+      <h2>Full-Service Appliance Repair</h2>
+      <p>From a leaking washer to a refrigerator that won't cool, our technicians handle it all. We're the <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">appliance repair service</a> Staten Island homeowners call first — whatever the brand, whatever the problem.</p>
+    </div>
+    <div class="services-grid">
+      <div class="ticket service-card">
+        <span class="service-num">01 / Laundry</span>
+        <h3>Washer Repair</h3>
+        <p>Leaks, drum issues, spin cycle failures, and washers that won't start — we diagnose and repair top-load and front-load washers from every major brand.</p>
+      </div>
+      <div class="ticket service-card">
+        <span class="service-num">02 / Laundry</span>
+        <h3>Dryer Repair</h3>
+        <p>No heat, excessive noise, or a dryer that won't tumble? We troubleshoot heating elements, belts, and motors to get your laundry routine back on track.</p>
+      </div>
+      <div class="ticket service-card">
+        <span class="service-num">03 / Kitchen</span>
+        <h3>Refrigerator Repair</h3>
+        <p>Warm fridges and freezers put food at risk. Our team repairs cooling issues, ice maker problems, and compressor failures quickly to protect your groceries.</p>
+      </div>
+      <div class="ticket service-card">
+        <span class="service-num">04 / Kitchen</span>
+        <h3>Dishwasher Repair</h3>
+        <p>From dishwashers that won't drain to units leaving dishes dirty, we repair pumps, seals, and controls so your dishwasher runs like new again.</p>
+      </div>
+      <div class="ticket service-card">
+        <span class="service-num">05 / Kitchen</span>
+        <h3>Oven &amp; Range Repair</h3>
+        <p>Uneven heating, faulty igniters, or a broken oven door — we service gas and electric ovens, stoves, and ranges safely and correctly.</p>
+      </div>
+      <div class="ticket service-card">
+        <span class="service-num">06 / General</span>
+        <h3>General Appliances Repair</h3>
+        <p>Microwaves, garbage disposals, and other household appliances — if it's built into your kitchen or laundry room, we can likely repair it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Why Choose Us</span>
+      <h2>Why Choose Appliance Repair Experts?</h2>
+      <p>There's no shortage of companies offering <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">appliances repair</a> in Staten Island. Here's what sets Appliance Repair Experts apart from the rest.</p>
+    </div>
+    <div class="why-grid">
+      <div class="ticket why-card">
+        <div class="why-icon">1</div>
+        <h3>Local Staten Island Team</h3>
+        <p>Based at 35 Oak Ln, we know the neighborhood and respond quickly to calls across Staten Island.</p>
+      </div>
+      <div class="ticket why-card">
+        <div class="why-icon">2</div>
+        <h3>Experienced Technicians</h3>
+        <p>Our repair experts are trained on all major appliance brands, so your washer, dryer, or fridge is in capable hands.</p>
+      </div>
+      <div class="ticket why-card">
+        <div class="why-icon">3</div>
+        <h3>Honest, Upfront Pricing</h3>
+        <p>No surprise fees. We diagnose the issue and explain your options before any repair work begins.</p>
+      </div>
+      <div class="ticket why-card">
+        <div class="why-icon">4</div>
+        <h3>Fast Response Times</h3>
+        <p>A broken appliance can't wait. We prioritize quick scheduling to get your household back to normal.</p>
+      </div>
+      <div class="ticket why-card">
+        <div class="why-icon">5</div>
+        <h3>Quality Workmanship</h3>
+        <p>We stand behind every repair, using reliable parts and proven techniques for lasting results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">FAQs</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Answers to common questions about our appliance repair service.</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>What areas does your appliance repair service cover?</summary>
+        <p>Appliance Repair Experts proudly serves Staten Island and the surrounding area from our location at 35 Oak Ln Ste 1A. If you've searched "appliance repair service near me," there's a good chance we already cover your neighborhood — call 917-653-3433 to confirm availability.</p>
+      </details>
+      <details>
+        <summary>What types of appliances repair do you handle?</summary>
+        <p>We repair washers, dryers, refrigerators, dishwashers, ovens, ranges, microwaves, and more. If you need to <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">repair my appliance</a> and you're not sure whether we cover it, just give us a call and we'll let you know right away.</p>
+      </details>
+      <details>
+        <summary>Do you offer washer repair for all brands?</summary>
+        <p>Yes. Our <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">washer repair</a> technicians are experienced with all major residential washer brands, handling everything from leaks and drainage issues to units that won't start or spin correctly.</p>
+      </details>
+      <details>
+        <summary>How fast can I get an appliance repair service appointment?</summary>
+        <p>We understand a broken appliance disrupts your routine, which is why we prioritize fast scheduling and aim to get a technician to you as soon as possible after your call.</p>
+      </details>
+      <details>
+        <summary>How do I get an estimate to repair my appliance?</summary>
+        <p>Simply call us at 917-653-3433 with your appliance type and the issue you're experiencing. Our team will walk you through next steps and get a technician scheduled to diagnose and repair it.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow" style="background:rgba(232,135,30,0.15);border:1px solid rgba(232,135,30,0.5);color:var(--orange);">Get In Touch</span>
+      <h2>Contact Information</h2>
+      <p>Reach out to Appliance Repair Experts today for reliable appliance repair service in Staten Island, NY. We're ready to help get your appliances running again.</p>
+
+      <div class="contact-row">
+        <div class="ci-icon">📍</div>
+        <div>
+          <strong>Address</strong>
+          <span>35 Oak Ln Ste 1A, Staten Island, NY 10312</span>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="ci-icon">📞</div>
+        <div>
+          <strong>Phone</strong>
+          <a href="tel:9176533433">917-653-3433</a>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="ci-icon">🌐</div>
+        <div>
+          <strong>Website URL</strong>
+          <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">appliancerepairexpertsny.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.1599286466176!2d-74.1816257!3d40.560145399999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c22f44cfeaaaab%3A0xc04bac64e1669bed!2sAppliance%20Repair%20Experts!5e0!3m2!1sen!2s!4v1785932048529!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Appliance Repair Experts &middot; 35 Oak Ln Ste 1A, Staten Island, NY 10312 &middot; <a href="tel:9176533433">917-653-3433</a> &middot; <a href="http://appliancerepairexpertsny.com/" target="_blank" rel="noopener">appliancerepairexpertsny.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
